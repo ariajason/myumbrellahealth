@@ -1,0 +1,1772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="google-site-verification" content="VGeBuQwmV5Py99fvJqV9A6zf35yFZll1HeZOlwqa7p0" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Primary Care &amp; Specialists in NYC | Umbrella Health</title>
+<meta name="description" content="Explore primary care and medical specialists in NYC, including preventive healthcare, specialist services and guidance for choosing the right provider.">
+
+<style>
+:root {
+    --blue: #397ff0;
+    --blue-dark: #2265d3;
+    --navy: #172e47;
+    --text: #263b50;
+    --muted: #78889a;
+    --light: #f5f8fc;
+    --white: #ffffff;
+    --border: #e8edf3;
+    --soft-blue: #eaf2ff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: white;
+    color: var(--text);
+    line-height: 1.75;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* SIMPLE HEADER - MATCHING VIDEO */
+
+header {
+    width: 100%;
+    height: 67px;
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #f1f3f6;
+}
+
+.navbar {
+    width: 100%;
+    height: 100%;
+    padding: 0 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.brand-symbol {
+    position: relative;
+    width: 29px;
+    height: 27px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-symbol span {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    border-radius: 100% 0 100% 0;
+}
+
+.brand-symbol span:nth-child(1) {
+    background: #f4c52f;
+    top: 1px;
+    left: 3px;
+    transform: rotate(0deg);
+}
+
+.brand-symbol span:nth-child(2) {
+    background: #39a9e5;
+    top: 1px;
+    right: 3px;
+    transform: rotate(90deg);
+}
+
+.brand-symbol span:nth-child(3) {
+    background: #e94d58;
+    bottom: 1px;
+    left: 3px;
+    transform: rotate(-90deg);
+}
+
+.brand-symbol span:nth-child(4) {
+    background: #45b58b;
+    bottom: 1px;
+    right: 3px;
+    transform: rotate(180deg);
+}
+
+.brand-name {
+    font-size: 19px;
+    font-weight: 400;
+    color: #777e88;
+    letter-spacing: -1px;
+    line-height: 1;
+}
+
+.brand-name small {
+    display: block;
+    font-size: 7px;
+    color: #a0a6ad;
+    letter-spacing: 3px;
+    text-align: center;
+    margin-top: 3px;
+}
+
+.menu-button {
+    width: 38px;
+    height: 38px;
+    border: none;
+    background: transparent;
+    color: #333;
+    font-size: 25px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-button:hover {
+    color: var(--blue);
+}
+
+.menu-panel {
+    display: none;
+    position: absolute;
+    right: 20px;
+    top: 60px;
+    width: 240px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    box-shadow: 0 12px 35px #172e471a;
+}
+
+.menu-panel.open {
+    display: block;
+}
+
+.menu-panel a {
+    display: block;
+    padding: 11px 13px;
+    color: var(--navy);
+    font-size: 13px;
+    border-radius: 7px;
+}
+
+.menu-panel a:hover {
+    background: var(--soft-blue);
+    color: var(--blue);
+}
+
+/* HERO */
+
+.hero {
+    background: #f5f9ff;
+    overflow: hidden;
+}
+
+.hero-container {
+    max-width: 1440px;
+    margin: auto;
+    min-height: 490px;
+    padding: 70px 5.5%;
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-label {
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 19px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.08;
+    letter-spacing: -2.6px;
+    font-weight: 900;
+    color: var(--navy);
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero-content p {
+    color: #687b8f;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 550px;
+    margin-bottom: 28px;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.primary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 23px;
+    background: var(--blue);
+    color: white;
+    font-size: 13px;
+    font-weight: 800;
+    border-radius: 30px;
+    box-shadow: 0 7px 20px #397ff02c;
+    transition: .25s;
+}
+
+.primary-btn:hover {
+    background: var(--blue-dark);
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    padding: 13px 20px;
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 700;
+    border: 1px solid #dce5ef;
+    border-radius: 30px;
+    background: white;
+}
+
+/* HERO IMAGE */
+
+.hero-visual {
+    position: relative;
+    min-height: 390px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-photo {
+    width: 88%;
+    height: 410px;
+    border-radius: 20px 20px 100px 20px;
+    overflow: hidden;
+    background: #e6eff9;
+}
+
+.hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.floating-card {
+    position: absolute;
+    background: white;
+    padding: 16px 19px;
+    border-radius: 13px;
+    box-shadow: 0 12px 35px #203b5718;
+    z-index: 3;
+}
+
+.floating-card.top {
+    top: 24px;
+    left: -5px;
+}
+
+.floating-card.bottom {
+    bottom: 25px;
+    right: -5px;
+}
+
+.floating-card small {
+    display: block;
+    font-size: 10px;
+    color: #8493a3;
+    margin-bottom: 3px;
+}
+
+.floating-card strong {
+    color: var(--navy);
+    font-size: 13px;
+}
+
+.floating-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--soft-blue);
+    color: var(--blue);
+    margin-right: 7px;
+}
+
+/* INSURANCE STRIP */
+
+.trust-strip {
+    background: #f7faff;
+    padding: 65px 20px 75px;
+    text-align: center;
+}
+
+.trust-inner {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.trust-inner p {
+    color: #687487;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 27px;
+}
+
+.trust-items {
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    gap: 14px;
+}
+
+.trust-items span {
+    min-height: 80px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 13px;
+    color: #526275;
+    font-size: 15px;
+    font-weight: 800;
+    box-shadow: 0 4px 20px #183e6007;
+}
+
+/* GENERAL LAYOUT */
+
+.container {
+    max-width: 1160px;
+    margin: auto;
+    padding: 0 25px;
+}
+
+.section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 43px;
+}
+
+.section-label {
+    color: var(--blue);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 13px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: clamp(29px, 4vw, 43px);
+    line-height: 1.2;
+    letter-spacing: -1.3px;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.article p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.95;
+    margin-bottom: 18px;
+}
+
+/* INTRO */
+
+.intro-section {
+    padding: 80px 0;
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.intro-image {
+    height: 410px;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #eaf2fa;
+}
+
+.intro-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.intro-content h2 {
+    font-size: 37px;
+    line-height: 1.22;
+    color: var(--navy);
+    letter-spacing: -1px;
+    margin-bottom: 22px;
+}
+
+.intro-content h2 span {
+    color: var(--blue);
+}
+
+.intro-content p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.95;
+    margin-bottom: 17px;
+}
+
+/* SPECIALISTS */
+
+.specialists-section {
+    background: #f5f8fc;
+}
+
+.specialist-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.specialist-card {
+    background: white;
+    border: 1px solid #e8edf3;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.specialist-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px #183e6012;
+}
+
+.specialist-image {
+    height: 190px;
+    overflow: hidden;
+    background: #e8f0f8;
+}
+
+.specialist-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.specialist-card:hover .specialist-image img {
+    transform: scale(1.05);
+}
+
+.specialist-content {
+    padding: 22px;
+}
+
+.specialist-content h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 9px;
+}
+
+.specialist-content p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* CARE COORDINATION */
+
+.coordination-section {
+    background: white;
+}
+
+.coordination-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.coordination-image {
+    height: 370px;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #eaf2f8;
+}
+
+.coordination-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.coordination-content h2 {
+    color: var(--navy);
+    font-size: 36px;
+    line-height: 1.25;
+    letter-spacing: -1px;
+    margin-bottom: 20px;
+}
+
+.coordination-content p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+/* PROVIDER SELECTION */
+
+.provider-section {
+    background: #f5f8fc;
+}
+
+.provider-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.provider-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 21px;
+    border-radius: 13px;
+    background: white;
+    border: 1px solid var(--border);
+    transition: .25s;
+}
+
+.provider-card:hover {
+    border-color: #b7d0f7;
+    box-shadow: 0 8px 25px #397ff00c;
+}
+
+.provider-number {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--soft-blue);
+    color: var(--blue);
+    font-size: 14px;
+    font-weight: 900;
+}
+
+.provider-card h3 {
+    color: var(--navy);
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.provider-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.75;
+    margin: 0;
+}
+
+/* PREVENTIVE CARE */
+
+.preventive-section {
+    background: white;
+}
+
+.preventive-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.preventive-image {
+    height: 390px;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #eaf2f8;
+}
+
+.preventive-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.preventive-content h2 {
+    font-size: 37px;
+    line-height: 1.25;
+    letter-spacing: -1px;
+    color: var(--navy);
+    margin-bottom: 22px;
+}
+
+.preventive-content h2 span {
+    color: var(--blue);
+}
+
+.preventive-content p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+/* FINAL INFORMATION */
+
+.final-section {
+    background: #f5f8fc;
+}
+
+.final-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.final-content h2 {
+    font-size: 38px;
+    line-height: 1.25;
+    color: var(--navy);
+    margin-bottom: 22px;
+}
+
+.final-content p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.95;
+    margin-bottom: 17px;
+}
+
+/* FINAL THOUGHTS */
+
+.final-thought {
+    background: #ffffff;
+    padding: 65px 25px;
+}
+
+.final-thought-inner {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    background: #f5f8fc;
+    border-left: 4px solid var(--blue);
+    border-radius: 12px;
+}
+
+.final-thought h2 {
+    color: var(--navy);
+    font-size: 30px;
+    line-height: 1.25;
+    margin-bottom: 15px;
+}
+
+.final-thought p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* CTA */
+
+.cta {
+    background: var(--blue);
+    padding: 65px 25px;
+    color: white;
+}
+
+.cta-inner {
+    max-width: 1120px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+}
+
+.cta h2 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 13px;
+    letter-spacing: -1px;
+}
+
+.cta p {
+    color: #e6efff;
+    font-size: 14px;
+    max-width: 650px;
+    line-height: 1.8;
+}
+
+.cta-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    padding: 15px 24px;
+    background: white;
+    color: var(--blue-dark);
+    font-size: 13px;
+    font-weight: 800;
+    border-radius: 30px;
+    transition: .25s;
+}
+
+.cta-link:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px #164d9a30;
+}
+
+/* DISCLAIMER */
+
+.disclaimer {
+    background: #fff;
+    padding: 24px 20px;
+}
+
+.disclaimer-inner {
+    max-width: 1100px;
+    margin: auto;
+    border-left: 3px solid var(--blue);
+    padding: 12px 18px;
+    background: #f7f9fc;
+}
+
+.disclaimer p {
+    color: #78889a;
+    font-size: 12px;
+    margin: 0;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    background: #3278e7;
+    color: white;
+}
+
+.footer-container {
+    max-width: 1440px;
+    padding: 55px 5.5% 30px;
+    margin: auto;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-brand {
+    max-width: 430px;
+}
+
+.footer-brand h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    color: #e1edff;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer-links {
+    display: flex;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.footer-column h4 {
+    color: white;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.footer-column a {
+    display: block;
+    color: #e0ebff;
+    font-size: 12px;
+    margin-bottom: 9px;
+}
+
+.footer-column a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    border-top: 1px solid #ffffff35;
+    margin-top: 35px;
+    padding-top: 22px;
+    color: #d7e7ff;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* TABLET */
+
+@media(max-width:950px) {
+
+    .hero-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .specialist-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .trust-items {
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:700px) {
+
+    header {
+        height: 62px;
+    }
+
+    .navbar {
+        padding: 0 17px;
+    }
+
+    .brand-name {
+        font-size: 18px;
+    }
+
+    .menu-button {
+        font-size: 24px;
+    }
+
+    .menu-panel {
+        top: 56px;
+        right: 12px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        padding: 48px 20px 30px;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+        letter-spacing: -1.6px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .hero-visual {
+        min-height: 340px;
+    }
+
+    .hero-photo {
+        width: 90%;
+        height: 320px;
+    }
+
+    .floating-card.top {
+        left: -3px;
+    }
+
+    .floating-card.bottom {
+        right: -3px;
+    }
+
+    .trust-strip {
+        padding: 45px 15px;
+    }
+
+    .trust-items {
+        grid-template-columns: repeat(2,1fr);
+        gap: 10px;
+    }
+
+    .trust-items span {
+        min-height: 65px;
+        font-size: 12px;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .container {
+        padding: 0 19px;
+    }
+
+    .intro-grid,
+    .coordination-grid,
+    .preventive-grid {
+        grid-template-columns: 1fr;
+        gap: 27px;
+    }
+
+    .intro-image,
+    .coordination-image,
+    .preventive-image {
+        height: 290px;
+    }
+
+    .intro-content h2,
+    .coordination-content h2,
+    .preventive-content h2 {
+        font-size: 29px;
+    }
+
+    .specialist-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .specialist-image {
+        height: 220px;
+    }
+
+    .provider-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .final-content h2 {
+        font-size: 30px;
+    }
+
+    .final-thought {
+        padding: 45px 19px;
+    }
+
+    .final-thought-inner {
+        padding: 22px;
+    }
+
+    .final-thought h2 {
+        font-size: 26px;
+    }
+
+    .cta-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cta h2 {
+        font-size: 30px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+    }
+
+    .footer-links {
+        gap: 25px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body id="top">
+
+<!-- SIMPLE HEADER -->
+
+<header>
+
+<nav class="navbar">
+
+    <a href="#top" class="brand">
+
+        <div class="brand-symbol">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="brand-name">
+            umbrella
+            <small>HEALTH</small>
+        </div>
+
+    </a>
+
+    <button
+        class="menu-button"
+        id="menuButton"
+        aria-label="Open navigation menu"
+        aria-expanded="false">
+        ☰
+    </button>
+
+    <div class="menu-panel" id="menuPanel">
+        <a href="#primary-care">Primary Care</a>
+        <a href="#specialists">Medical Specialists</a>
+        <a href="#coordination">Care Coordination</a>
+        <a href="#choosing-provider">Choosing a Provider</a>
+        <a href="#preventive-care">Preventive Healthcare</a>
+        <a href="#conclusion">Conclusion</a>
+    </div>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-container">
+
+    <div class="hero-content">
+
+        <div class="hero-label">
+            Comprehensive Healthcare Information
+        </div>
+
+        <h1>
+            Primary Care &amp;
+            <span>Specialists in NYC</span>
+        </h1>
+
+        <p>
+            Finding the right healthcare provider is an important part
+            of maintaining long-term health. Explore primary care,
+            medical specialists, preventive services, and coordinated
+            healthcare options in New York City.
+        </p>
+
+        <div class="hero-actions">
+        </div>
+
+    </div>
+
+    <div class="hero-visual">
+
+        <div class="hero-photo">
+            <img
+                src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1000&q=85"
+                alt="Healthcare professional in a clinical setting">
+        </div>
+
+        <div class="floating-card top">
+            <small>Healthcare information</small>
+            <strong>
+                <span class="floating-icon">+</span>
+                Primary Care
+            </strong>
+        </div>
+
+        <div class="floating-card bottom">
+            <small>Medical services</small>
+            <strong>
+                <span class="floating-icon">♡</span>
+                Specialist Care
+            </strong>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- INSURANCE STYLE STRIP -->
+
+<section class="trust-strip">
+
+<div class="trust-inner">
+
+    <p>HEALTHCARE SERVICES AND SPECIALITIES</p>
+
+    <div class="trust-items">
+        <span>Primary Care</span>
+        <span>Cardiology</span>
+        <span>Dermatology</span>
+        <span>Orthopedics</span>
+        <span>Neurology</span>
+        <span>Preventive Care</span>
+    </div>
+
+</div>
+
+</section>
+
+<!-- PRIMARY CARE -->
+
+<section class="intro-section" id="primary-care">
+
+<div class="container">
+
+<div class="intro-grid">
+
+    <div class="intro-image">
+        <img
+            src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=85"
+            alt="Doctor discussing healthcare with a patient">
+    </div>
+
+    <div class="intro-content">
+
+        <div class="section-label">
+            PRIMARY HEALTHCARE
+        </div>
+
+        <h2>
+            Understanding Primary Care Services in
+            <span>New York City</span>
+        </h2>
+
+        <p>
+            Primary care is often the first point of contact for people
+            seeking medical attention <a href="https://www.myumbrellahealth.com/" target="_blank" style="color: #007bff; font-weight: bold; text-decoration: underline;">https://www.myumbrellahealth.com/</a>.
+            A primary care provider helps patients manage general
+            health concerns, monitor existing conditions, and identify
+            potential health issues before they become more serious.
+        </p>
+
+        <p>
+            Common primary care services include annual physical
+            examinations, blood pressure monitoring, routine health
+            screenings, vaccinations, and treatment for common
+            illnesses. These services help patients maintain a
+            clearer understanding of their overall health.
+        </p>
+
+        <p>
+            Having an ongoing relationship with a primary care
+            provider can also make healthcare decisions easier.
+            Providers can review medical history, discuss symptoms,
+            recommend preventive measures, and determine when
+            additional medical evaluation may be necessary.
+        </p>
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SPECIALISTS -->
+
+<section class="section specialists-section" id="specialists">
+
+<div class="container">
+
+    <div class="section-heading">
+
+        <div class="section-label">
+            SPECIALIST MEDICAL SERVICES
+        </div>
+
+        <h2>Why Medical Specialists Are Important</h2>
+
+        <p>
+            While primary care providers handle many general health
+            concerns, certain conditions require additional medical
+            expertise. Medical specialists focus on particular areas
+            of the body, specific diseases, or complex health conditions.
+        </p>
+
+        <p>
+            Depending on individual needs, patients may seek care
+            from specialists such as:
+        </p>
+
+    </div>
+
+    <div class="specialist-grid">
+
+        <div class="specialist-card">
+
+            <div class="specialist-image">
+                <img
+                    src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=700&q=80"
+                    alt="Cardiology medical professional">
+            </div>
+
+            <div class="specialist-content">
+                <h3>Cardiologists</h3>
+                <p>
+                    Focus on heart health, cardiovascular conditions,
+                    and related concerns.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="specialist-card">
+
+            <div class="specialist-image">
+                <img
+                    src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=80"
+                    alt="Dermatology healthcare professional">
+            </div>
+
+            <div class="specialist-content">
+                <h3>Dermatologists</h3>
+                <p>
+                    Diagnose and treat conditions involving the skin,
+                    hair, and nails.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="specialist-card">
+
+            <div class="specialist-image">
+                <img
+                    src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=700&q=80"
+                    alt="Orthopedic healthcare professional">
+            </div>
+
+            <div class="specialist-content">
+                <h3>Orthopedic Specialists</h3>
+                <p>
+                    Address problems affecting bones, joints,
+                    muscles, and ligaments.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="specialist-card">
+
+            <div class="specialist-image">
+                <img
+                    src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=700&q=80"
+                    alt="Neurology medical examination">
+            </div>
+
+            <div class="specialist-content">
+                <h3>Neurologists</h3>
+                <p>
+                    Evaluate conditions involving the brain,
+                    spinal cord, and nervous system.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="specialist-card">
+
+            <div class="specialist-image">
+                <img
+                    src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=700&q=80"
+                    alt="Healthcare professional providing patient care">
+            </div>
+
+            <div class="specialist-content">
+                <h3>Gastroenterologists</h3>
+                <p>
+                    Provide care for digestive system conditions
+                    and related disorders.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="specialist-card">
+
+            <div class="specialist-image">
+                <img
+                    src="https://images.unsplash.com/photo-1612531386530-97286d97c2d2?auto=format&fit=crop&w=700&q=80"
+                    alt="Medical specialist in a clinical environment">
+            </div>
+
+            <div class="specialist-content">
+                <h3>Endocrinologists</h3>
+                <p>
+                    Manage hormonal conditions and disorders
+                    affecting the endocrine system.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <p style="margin-top:30px;text-align:center;color:#78889a;font-size:14px;">
+        The appropriate specialist depends on the patient's symptoms,
+        medical history, and healthcare needs. A primary care provider
+        can often help determine whether a specialist consultation
+        is appropriate.
+    </p>
+
+</div>
+
+</section>
+
+<!-- CARE COORDINATION -->
+
+<section class="section coordination-section" id="coordination">
+
+<div class="container">
+
+<div class="coordination-grid">
+
+    <div class="coordination-content">
+
+        <div class="section-label">
+            CONNECTED HEALTHCARE
+        </div>
+
+        <h2>Connecting Primary Care With Specialist Treatment</h2>
+
+        <p>
+            Coordinated healthcare can make a meaningful difference
+            in how patients manage their medical needs. Primary care
+            providers and specialists may work together to review
+            test results, discuss treatment options, and monitor
+            changes in a patient's condition.
+        </p>
+
+        <p>
+            For example, someone experiencing ongoing joint discomfort
+            may initially discuss the problem with a primary care
+            provider. Depending on the examination and findings,
+            the provider may recommend an orthopedic evaluation.
+        </p>
+
+        <p>
+            This approach helps patients understand their treatment
+            options while maintaining continuity between different
+            healthcare services. Communication between healthcare
+            professionals can also reduce confusion about medications,
+            follow-up appointments, and recommended tests.
+        </p>
+
+    </div>
+
+    <div class="coordination-image">
+        <img
+            src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=900&q=85"
+            alt="Healthcare professionals discussing patient treatment">
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CHOOSING A PROVIDER -->
+
+<section class="section provider-section" id="choosing-provider">
+
+<div class="container">
+
+    <div class="section-heading">
+
+        <div class="section-label">
+            MAKING AN INFORMED CHOICE
+        </div>
+
+        <h2>Choosing the Right Healthcare Provider in NYC</h2>
+
+        <p>
+            New York City offers a wide range of healthcare options,
+            so selecting an appropriate provider requires some
+            consideration. Patients should look beyond convenience
+            and evaluate whether a medical professional meets their
+            individual requirements.
+        </p>
+
+        <p>Important factors include:</p>
+
+    </div>
+
+    <div class="provider-grid">
+
+        <div class="provider-card">
+            <div class="provider-number">01</div>
+            <div>
+                <h3>Medical Qualifications</h3>
+                <p>
+                    Review the provider's education, credentials,
+                    and relevant experience.
+                </p>
+            </div>
+        </div>
+
+        <div class="provider-card">
+            <div class="provider-number">02</div>
+            <div>
+                <h3>Healthcare Services</h3>
+                <p>
+                    Confirm that the practice offers the type
+                    of care you need.
+                </p>
+            </div>
+        </div>
+
+        <div class="provider-card">
+            <div class="provider-number">03</div>
+            <div>
+                <h3>Insurance Acceptance</h3>
+                <p>
+                    Check whether your health insurance plan
+                    is accepted.
+                </p>
+            </div>
+        </div>
+
+        <div class="provider-card">
+            <div class="provider-number">04</div>
+            <div>
+                <h3>Appointment Availability</h3>
+                <p>
+                    Consider scheduling options and office accessibility.
+                </p>
+            </div>
+        </div>
+
+        <div class="provider-card">
+            <div class="provider-number">05</div>
+            <div>
+                <h3>Communication</h3>
+                <p>
+                    Choose a provider who listens carefully and
+                    explains medical information clearly.
+                </p>
+            </div>
+        </div>
+
+        <div class="provider-card">
+            <div class="provider-number">06</div>
+            <div>
+                <h3>Location</h3>
+                <p>
+                    Consider travel distance and convenience
+                    when planning regular appointments.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <p style="text-align:center;margin-top:27px;color:#78889a;font-size:14px;">
+        Taking time to compare these factors can help patients
+        make more informed healthcare decisions.
+    </p>
+
+</div>
+
+</section>
+
+<!-- PREVENTIVE CARE -->
+
+<section class="section preventive-section" id="preventive-care">
+
+<div class="container">
+
+<div class="preventive-grid">
+
+    <div class="preventive-image">
+        <img
+            src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=900&q=85"
+            alt="Preventive healthcare consultation">
+    </div>
+
+    <div class="preventive-content">
+
+        <div class="section-label">
+            LONG-TERM WELLNESS
+        </div>
+
+        <h2>
+            The Importance of
+            <span>Preventive Healthcare</span>
+        </h2>
+
+        <p>
+            Preventive care is an essential part of maintaining good
+            health. Regular medical visits allow healthcare providers
+            to monitor important health indicators and identify
+            possible concerns at an earlier stage.
+        </p>
+
+        <p>
+            Routine screenings, vaccinations, lifestyle discussions,
+            and periodic examinations can support better health
+            management. Recommendations may vary according to age,
+            medical history, family history, and individual risk factors.
+        </p>
+
+        <p>
+            Patients should also discuss changes in their health
+            rather than waiting until symptoms become difficult
+            to manage.
+        </p>
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- INFORMED DECISIONS -->
+
+<section class="section final-section" id="conclusion">
+
+<div class="container">
+
+    <div class="final-content">
+
+        <div class="section-label">
+            HEALTHCARE DECISIONS
+        </div>
+
+        <h2>Making Informed Healthcare Decisions</h2>
+
+        <p>
+            Access to appropriate medical care involves understanding
+            personal health needs and knowing when professional
+            attention is necessary. Primary care providers offer
+            a starting point for routine healthcare, while specialists
+            provide focused evaluations and treatment when required.
+        </p>
+
+        <p>
+            For individuals and families exploring
+            <strong>Primary Care &amp; Specialists in NYC</strong>,
+            the goal should be to find qualified healthcare
+            professionals who offer suitable services, clear
+            communication, and appropriate follow-up care.
+        </p>
+        <p>
+            Building a relationship with a healthcare provider
+            and staying consistent with recommended medical
+            appointments can help support informed decisions
+            and long-term health management.
+        </p>
+    </div>
+</div>
+</section>
+<div style="width: 100%; display: flex; justify-content: center; align-items: center; margin: 30px auto; padding: 0 15px;">
+
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d46830151.11795828!2d-119.8093025!3d44.24236485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54eab584e432360b%3A0x1c3bb99243deb742!2sUnited%20States!5e0!3m2!1sen!2s!4v1796108012473!5m2!1sen!2s"
+        width="600"
+        height="450"
+        style="border: 0; max-width: 100%; border-radius: 12px;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin">
+    </iframe>
+</div>
+<!-- FINAL THOUGHTS -->
+<section class="final-thought">
+    <div class="final-thought-inner">
+        <h2>Final Thoughts</h2>
+        <p>
+            Choosing between primary care and specialist services is an
+            important part of managing personal health needs. Regular
+            communication with a qualified healthcare provider, attention
+            to preventive care, and appropriate specialist referrals can
+            help patients make informed decisions at every stage of their
+            healthcare journey. Taking time to understand available
+            services and individual care requirements can support a more
+            organised and confident approach to long-term health.
+        </p>
+    </div>
+</section>
+<!-- CTA -->
+<section class="cta">
+<div class="cta-inner">
+    <div>
+        <h2>Better Understanding Starts With Better Information.</h2>
+        <p>
+            Learn about primary healthcare, medical specialities,
+            preventive services, and the factors that matter when
+            selecting a healthcare provider in New York City.
+        </p>
+    </div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-container">
+
+    <div class="footer-top">
+
+        <div class="footer-brand">
+
+            <h3>Umbrella Health</h3>
+
+            <p>
+                General healthcare information about primary care,
+                medical specialities, preventive services, and
+                informed healthcare decisions.
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <div class="footer-column">
+                <h4>Healthcare</h4>
+                <a href="#primary-care">Primary Care</a>
+                <a href="#specialists">Medical Specialists</a>
+                <a href="#coordination">Care Coordination</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Information</h4>
+                <a href="#choosing-provider">Choosing a Provider</a>
+                <a href="#preventive-care">Preventive Care</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <span>© 2026 Umbrella Health. All rights reserved.</span>
+
+        <span>General healthcare information and education.</span>
+
+    </div>
+
+</div>
+
+</footer>
+
+<!-- HEADER MENU FUNCTION -->
+
+<script>
+
+const menuButton = document.getElementById("menuButton");
+const menuPanel = document.getElementById("menuPanel");
+
+menuButton.addEventListener("click", function() {
+
+    const isOpen = menuPanel.classList.toggle("open");
+
+    menuButton.setAttribute("aria-expanded", isOpen);
+
+    menuButton.innerHTML = isOpen ? "&times;" : "&#9776;";
+
+});
+
+document.querySelectorAll(".menu-panel a").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        menuPanel.classList.remove("open");
+
+        menuButton.setAttribute("aria-expanded", "false");
+
+        menuButton.innerHTML = "&#9776;";
+
+    });
+
+});
+
+document.addEventListener("click", function(event) {
+
+    if (!menuButton.contains(event.target) &&
+        !menuPanel.contains(event.target)) {
+
+        menuPanel.classList.remove("open");
+
+        menuButton.setAttribute("aria-expanded", "false");
+
+        menuButton.innerHTML = "&#9776;";
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
